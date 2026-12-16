@@ -1,0 +1,25 @@
+class Emp // Emp - name of class
+{
+int eno,sal; // instance variable
+String ename; // instance variable
+void input(int e, int s, String na)
+{
+eno=e;
+sal=s;
+ename=na;
+}
+void display()
+{
+System.out.println("Emp No: " + eno);
+System.out.println("Emp Sal: " + sal);
+System.out.println("Emp Name: " + ename);
+}
+}
+class Main
+{
+public static void main(String args[])
+{
+  Emp emp=new Emp();
+  emp.input(4014,200000,"dhanya");
+  emp.display();
+}}

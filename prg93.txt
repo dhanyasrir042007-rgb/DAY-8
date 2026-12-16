@@ -1,0 +1,44 @@
+import java.util.*;
+class Emp // Emp - name of class
+{
+int eno,sal; // instance variable
+String ename; // instance variable
+void input(int e, int s, String na)
+{
+eno=e;
+sal=s;
+ename=na;
+}
+void display()
+{
+System.out.println("Emp No: " + eno);
+System.out.println("Emp Sal: " + sal);
+System.out.println("Emp Name: " + ename);
+}
+}
+class Main
+{
+public static void main(String args[])
+{ 
+  Scanner sc=new Scanner(System.in);
+  System.out.print("Enter No: ");
+  int no=sc.nextInt();
+  sc.nextLine();
+  Emp e[] =new Emp[no]; // new operator keyword create an instance
+  for(int i = 0 ;i<no;i++)
+  {
+  System.out.print("Enter Name:");
+  String na=sc.nextLine();
+  System.out.print("Enter Regno :");
+  int r=sc.nextInt();
+  System.out.print("Enter Salary:");
+  int s=sc.nextInt();
+  e[i]=new Emp();
+  e[i].input(r,s,na);
+  sc.nextLine();
+
+}
+for(int i=0;i<no;i++)
+e[i].display();
+}
+}

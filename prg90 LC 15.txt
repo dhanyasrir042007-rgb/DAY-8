@@ -1,0 +1,9 @@
+class Solution {
+    public int thirdMax(int[] nums) {
+        int[] res=Arrays.stream(nums).distinct().sorted().toArray();
+        if(res.length<3){
+            return res[res.length-1];
+        }
+        return res[res.length-3];
+    }
+}

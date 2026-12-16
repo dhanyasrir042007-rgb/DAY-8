@@ -1,0 +1,46 @@
+• filter(Predicate<T>):  
+	• distinct():  
+	• limit(long maxSize):  
+	• skip(long n): 
+	 
+• Mapping & Transforming.
+	• map(Function<T, R>):
+
+
+
+import java.util.Arrays;
+import java.util.stream.IntStream; // java, util, stream - paclages, IntStream - predefined class
+class Main
+{
+public static void main(String args[])
+{
+int[] arr={50,10,5,-2,40,7};
+Arrays.stream(arr).filter(n-> n>=20).forEach(e->System.out.println(e+ " "));
+}
+}
+
+
+
+import java.util.Arrays;
+import java.util.stream.IntStream; // java, util, stream - paclages, IntStream - predefined class
+class Main
+{
+public static void main(String args[])
+{
+int[] arr={50,10,5,-2,40,7,10};
+Arrays.stream(arr).distinct().forEach(e->System.out.println(e+ " "));
+}
+}
+
+
+
+import java.util.Arrays;
+import java.util.stream.IntStream; // java, util, stream - paclages, IntStream - predefined class
+class Main
+{
+public static void main(String args[])
+{
+int[] arr={50,10,5,-2,40,7};
+Arrays.stream(arr).map(n-> Math.abs(n)).forEach(e->System.out.println(e+ " "));
+}
+}

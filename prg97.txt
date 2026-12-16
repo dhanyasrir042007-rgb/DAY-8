@@ -1,0 +1,11 @@
+//Immutable program
+
+class Main
+{
+public static void main(String args[])
+{
+String s="NGP";
+System.out.println(s); // NGP
+s.concat("Coimbatore"); // doesn't allow to change
+System.out.println(s);
+}}
